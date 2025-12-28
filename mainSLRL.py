@@ -73,7 +73,7 @@ def run(args):
     print("search_size, args.start", len(seeds))
     
     
-    for i in range(10): 
+    for i in range(len(seeds)): 
         print(f"正在处理_{args.dataset}_第{i}个节点") # Đang xử lý node thứ i
         seed, com_index = seeds[i], com_indexs[i]
         
